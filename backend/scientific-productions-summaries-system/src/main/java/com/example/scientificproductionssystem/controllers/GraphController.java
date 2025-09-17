@@ -29,9 +29,12 @@ public class GraphController {
     @PostMapping
     public ResponseEntity<?> createResearchersGraph(@RequestBody @Nullable List<Long> ids,
                                                     @RequestParam(name = "productionType", required = false, defaultValue = "all") String productionType,
-                                                    @RequestParam(name = "vertexType", required = false, defaultValue = "researcher") String vertexType)
+                                                    @RequestParam(name = "vertexType", required = false, defaultValue = "researcher") String vertexType,
+                                                    @RequestParam(name = "stringAlgorithm", required = false, defaultValue = "jaro-winkler") String stringAlgorithm,
+                                                    @RequestParam(name = "threshold", required = false, defaultValue = "1") double threshold)
+
     {
-        GraphDTO graphDTO = graphService.buildGraph(ids, productionType, vertexType);
+        GraphDTO graphDTO = graphService.buildGraph(ids, productionType, vertexType, stringAlgorithm, threshold);
 
         return ResponseEntity.ok(graphDTO);
     }

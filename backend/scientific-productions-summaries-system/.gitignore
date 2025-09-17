@@ -18,6 +18,8 @@
 # Merge Files
 *.bak
 
+*.xlsx
+
 #Gradle temporary files
 target/
 

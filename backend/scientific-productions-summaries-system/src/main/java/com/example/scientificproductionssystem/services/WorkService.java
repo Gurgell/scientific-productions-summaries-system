@@ -31,12 +31,6 @@ public class WorkService {
     ArticleRepository articleRepository;
 
     @Autowired
-    InstituteRepository instituteRepository;
-
-    @Autowired
-    ResearcherRepository researcherRepository;
-
-    @Autowired
     WorkMapper workMapper;
 
     public WorkDetailsDTO findById(Long id){
