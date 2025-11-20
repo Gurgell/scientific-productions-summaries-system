@@ -26,6 +26,7 @@ public class ExcelExporter {
         header.createCell(4).setCellValue("Remaining Researcher (Target) Name");
         header.createCell(5).setCellValue("Remaining Researcher (Target) Quote name");
         header.createCell(6).setCellValue("Similarity Score");
+        header.createCell(7).setCellValue("Classification");
 
         for (String[] match : matches) {
             Row row = sheet.createRow(rowNum++);
